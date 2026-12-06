@@ -1,0 +1,26 @@
+icd_code,description,category
+A90,Dengue fever,Infectious
+A01.0,Typhoid fever,Infectious
+B54,Malaria,Infectious
+J18.9,Pneumonia,Respiratory
+J45.909,Asthma,Respiratory
+U07.1,COVID-19,Respiratory
+K35.80,Acute appendicitis,Digestive
+K80.20,Gallstones,Digestive
+K40.90,Inguinal hernia,Digestive
+A09,Gastroenteritis,Digestive
+H25.9,Senile cataract,Eye
+N20.0,Kidney stone,Urinary
+N39.0,Urinary tract infection,Urinary
+I21.9,Acute myocardial infarction,Cardiac
+I10,Hypertension,Cardiac
+I50.9,Heart failure,Cardiac
+E11.9,Type 2 diabetes,Endocrine
+S82.90,Fracture of lower leg,Injury
+S72.00,Fracture of femur,Injury
+M17.11,Knee osteoarthritis,Musculoskeletal
+O80,Normal delivery,Maternity
+O82,Caesarean delivery,Maternity
+C50.9,Breast cancer,Oncology
+G40.909,Epilepsy,Neuro
+I63.9,Cerebral infarction (stroke),Neuro

@@ -1,0 +1,27 @@
+policy_id,member_id,member_name,relationship,dob,gender,phone,email,city,state,sum_insured,policy_start_date,policy_end_date,endorsement_type,aadhaar_linked,nominee_name
+STR-934642,STR-934642-01,Sai Goud,SELF,1978/10/09,F,7839649759,sai395@gmail.com,Vijayawada,Andhra Pradesh,500000,11-02-2024,09-02-2025,NEW,Y,Suresh Goud
+STR-934642,STR-934642-02,Prasad Goud,SPOUSE,10-12-1985,F,+91 7229521834,,Vijayawada,Andhra Pradesh,500000,11-02-2024,09-02-2025,NEW,Y,Naveen Goud
+STR-934642,STR-934642-03,AJAY GOUD,SON,11-11-2017,M,8280239849,ajay304@gmail.com,Vijayawada,Andhra Pradesh,"5,00,000",11-02-2024,09-02-2025,NEW,Y,Radha Goud
+STR-824909,STR-824909-01,Sravani Kumar,SELF,10-06-1976,F,6278075596,sravani479@gmail.com,Pune,Maharashtra,500000,16-06-2024,15-06-2025,NEW,Y,Harika Kumar
+STR-824909,STR-824909-02, Priya Kumar ,SPOUSE,25-05-1979,F,8798282990,priya388@gmail.com,Pune,Maharashtra,500000,16-06-2024,15-06-2025,NEW,Y,Kiran Kumar
+STR-824909,STR-824909-03,Lakshmi Kumar,SON,27-03-2021,Male,+91 7919461711,lakshmi641@gmail.com,Pune,Maharashtra,500000,16-06-2024,15-06-2025,NEW,Y,Deepika Kumar
+STR-987485,STR-987485-01,Srinivas Pillai,SELF,29-09-1982,F,6324822599,,Mumbai,Maharashtra,2000000,07-10-2023,05-10-2024,NEW,Y,Karthik Pillai
+STR-227616,STR-227616-01, Vijay Naidu ,SELF,01-03-1964,F,+91 7372967024,vijay810@gmail.com,Chennai,Tamil Nadu,"20,00,000",14-05-2024,13-05-2025,NEW,Y,Swathi Naidu
+STR-227616,STR-227616-02,Vijay Naidu,SPOUSE,1985/02/28,F,7909128447,vijay291@gmail.com,Chennai,Tamil Nadu,2000000,14-05-2024,13-05-2025,NEW,Y,Padma Naidu
+STR-227616,STR-227616-03,srinivas naidu,SON,11-07-2009,Male,7671730652,srinivas30@gmail.com,Chennai,Tamil Nadu,"20,00,000",14-05-2024,13-05-2025,NEW,Y,Naveen Naidu
+STR-376484,STR-376484-01,Lakshmi Naidu,SELF,19-05-1966,F,7817770292,lakshmi90@gmail.com,Warangal,Telangana,500000,27-09-2023,25-09-2024,NEW,Y,Naveen Naidu
+STR-376484,STR-376484-02,ajay naidu,SPOUSE,1984/01/19,F,+91 6185117203,ajay198@gmail.com,Warangal,Telangana,500000,27-09-2023,25-09-2024,NEW,N,Kiran Naidu
+STR-176261,STR-176261-01,Vamsi Iyer,SELF,10-01-1971,M,6709881671,vamsi750@gmail.com,Warangal,Telangana,"15,00,000",15-01-2024,13-01-2025,NEW,Y,Swathi Iyer
+STR-176261,STR-176261-02,srinivas iyer,SPOUSE,1970/09/22,female,+91 8764538002,srinivas411@gmail.com,Warangal,Telangana,"15,00,000",15-01-2024,13-01-2025,NEW,Y,Radha Iyer
+STR-176261,STR-176261-03, Gopal Iyer ,SON,19-07-2007,M,7243049224,gopal226@gmail.com,Warangal,Telangana,"15,00,000",15-01-2024,13-01-2025,NEW,N,Sravani Iyer
+STR-296176,STR-296176-01, Keerthi Naidu ,SELF,31-01-1987,female,8540291410,keerthi457@gmail.com,Hyderabad,Telangana,1500000,17-09-2023,15-09-2024,NEW,N,Sunitha Naidu
+STR-296176,STR-296176-02,Ajay Naidu,SPOUSE,03-08-1973,F,94016 68282,ajay205@gmail.com,Hyderabad,Telangana,1500000,17-09-2023,15-09-2024,NEW,N,Padma Naidu
+STR-849909,STR-849909-01,Ravi Varma,SELF,01-08-1969,Female,8171334863,ravi788@gmail.com,Bengaluru,Karnataka,"3,00,000",08-08-2023,06-08-2024,NEW,N,Divya Varma
+STR-849909,STR-849909-02,Suresh Varma,SPOUSE,12-11-1995,F,+91 9015958046,suresh170@gmail.com,Bengaluru,Karnataka,300000,08-08-2023,06-08-2024,NEW,Y,Anitha Varma
+STR-739195,STR-739195-01,Priya Gupta,SELF,16-02-1994,Female,6959282663,priya384@gmail.com,Bengaluru,Karnataka,300000,18-01-2024,16-01-2025,NEW,Y,Rajesh Gupta
+STR-614900,STR-614900-01,swathi patel,SELF,31-07-1980,Female,,,Pune,Maharashtra,2000000,20-09-2023,18-09-2024,NEW,N,Ramesh Patel
+STR-614900,STR-614900-02,Ravi Patel,SPOUSE,01-01-1961,F,+91-8363186952,ravi521@gmail.com,Pune,Maharashtra,2000000,20-09-2023,18-09-2024,NEW,Y,Naveen Patel
+,STR-960385-01,Naveen Nair,SELF,1992/03/07,F,7192400784,,Visakhapatnam,Andhra Pradesh,500000,28-12-2023,26-12-2024,NEW,N,Sunitha Nair
+STR-960385,STR-960385-02,AJAY NAIR,SPOUSE,11-12-1986,F,8023999963,ajay780@gmail.com,Visakhapatnam,Andhra Pradesh,500000,26-12-2024,28-12-2023,NEW,N,Ajay Nair
+STR-960385,STR-960385-03, Rajesh Nair ,SON,26-12-2013,M,6384027815,rajesh447@gmail.com,Visakhapatnam,Andhra Pradesh,500000,28-12-2023,26-12-2024,NEW,Y,Srinivas Nair
+STR-792486,STR-792486-01, Kavya Singh ,SELF,1962/02/11,M,9770395908,kavya858@gmail.com,Vijayawada,Andhra Pradesh,2000000,13-10-2023,11-10-2024,NEW,Y,Venkata Singh

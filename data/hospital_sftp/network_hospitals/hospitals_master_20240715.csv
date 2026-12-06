@@ -1,0 +1,52 @@
+hospital_id,hospital_name,city,state,tier,is_network,empanelled_date,tariff_category
+HSP001,Rainbow Hospitals Pune,Pune,Maharashtra,Tier2,Y,2023-02-11,B
+HSP002,Venkateswara Hospitals Guntur,Guntur,Andhra Pradesh,Tier1,Y,2023-03-31,B
+HSP003,Global Hospitals Chennai,Chennai,Tamil Nadu,Tier1,Y,2022-11-23,B
+HSP004,KIMS Hospitals Mumbai,Mumbai,Maharashtra,Tier1,Y,2023-02-28,B
+HSP005,Venkateswara Hospitals Vijayawada,Vijayawada,Andhra Pradesh,Tier1,N,2015-08-28,B
+HSP006,Ramesh Hospitals Bengaluru,Bengaluru,Karnataka,Tier1,Y,2016-07-23,B
+HSP007,Manipal Hospitals Bengaluru,Bengaluru,Karnataka,Tier2,Y,2018-08-26,B
+HSP008,Manipal Hospitals Bengaluru,,Karnataka,Tier1,N,2019-07-25,A
+HSP009,Yashoda Hospitals Visakhapatnam,Visakhapatnam,Andhra Pradesh,Tier1,Y,2017-11-26,C
+HSP010,Omni Hospitals Chennai,Chennai,Tamil Nadu,Tier3,Y,2018-09-18,C
+HSP011,Continental Hospitals Delhi,Delhi,Delhi,Tier1,N,2019-02-06,A
+HSP012,Fortis Hospitals Visakhapatnam,Visakhapatnam,Andhra Pradesh,Tier3,Y,2022-01-16,A
+HSP013,Narayana Hospitals Guntur,Guntur,Andhra Pradesh,Tier2,Y,2022-12-12,C
+HSP014,Rainbow Hospitals Pune,Pune,Maharashtra,Tier1,Y,2017-04-27,C
+HSP015,Care Hospitals Warangal,Warangal,Telangana,Tier1,Y,2016-09-09,B
+HSP016,Fortis Hospitals Visakhapatnam,Visakhapatnam,Andhra Pradesh,Tier1,Y,2018-03-10,A
+HSP017,Max Hospitals Pune,Pune,Maharashtra,Tier2,Y,2019-11-21,C
+HSP018,Medicover Hospitals Bengaluru,Bengaluru,Karnataka,Tier1,Y,2018-02-14,A
+HSP019,Star Hospitals Delhi,Delhi,Delhi,Tier1,Y,2017-03-11,B
+HSP020,Sri Sai Hospitals Vijayawada,Vijayawada,Andhra Pradesh,Tier1,Y,2023-05-31,C
+HSP021,Omni Hospitals Hyderabad,Hyderabad,Telangana,Tier3,N,2023-01-30,C
+HSP022,Care Hospitals Warangal,Warangal,Telangana,Tier1,Y,2016-05-28,A
+HSP023,KIMS Hospitals Delhi,Delhi,Delhi,Tier1,Y,2021-07-19,C
+HSP024,Rainbow Hospitals Vijayawada,Vijayawada,Andhra Pradesh,Tier1,Y,2016-03-03,C
+HSP025,Max Hospitals Mumbai,Mumbai,Maharashtra,Tier1,Y,2021-04-12,A
+HSP026,Manipal Hospitals Mumbai,Mumbai,Maharashtra,Tier1,Y,2015-04-29,A
+HSP027,Care Hospitals Hyderabad,Hyderabad,Telangana,Tier1,Y,2022-03-25,A
+HSP028,Rainbow Hospitals Pune,Pune,Maharashtra,Tier3,Y,2023-03-20,B
+HSP029,Medicover Hospitals Pune,Pune,Maharashtra,Tier3,Y,2020-01-13,B
+HSP030,Sunshine Hospitals Delhi,Delhi,Delhi,Tier1,Y,2019-06-18,A
+HSP031,Fortis Hospitals Vijayawada,Vijayawada,Andhra Pradesh,Tier3,Y,2016-05-03,B
+HSP032,Continental Hospitals Hyderabad,Hyderabad,Telangana,Tier3,Y,2015-06-03,A
+HSP033,Ramesh Hospitals Delhi,Delhi,Delhi,Tier3,Y,2015-07-24,B
+HSP034,Apollo Hospitals Chennai,Chennai,Tamil Nadu,Tier2,Y,2017-11-13,C
+HSP035,Continental Hospitals Vijayawada,Vijayawada,Andhra Pradesh,Tier1,Y,2019-11-01,A
+HSP036,Rainbow Hospitals Vijayawada,Vijayawada,Andhra Pradesh,Tier1,N,2018-06-13,B
+HSP037,Rainbow Hospitals Pune,Pune,Maharashtra,Tier2,Y,2019-11-13,B
+HSP038,Manipal Hospitals Delhi,Delhi,Delhi,Tier1,Y,2016-05-13,A
+HSP039,Global Hospitals Chennai,Chennai,Tamil Nadu,Tier1,Y,2016-01-26,A
+HSP040,Apollo Hospitals Bengaluru,Bengaluru,Karnataka,Tier2,Y,2018-07-24,C
+HSP041,Sunshine Hospitals Delhi,Delhi,Delhi,Tier1,Y,2016-03-18,B
+HSP042,Max Hospitals Warangal,Warangal,Telangana,Tier2,Y,2016-10-14,A
+HSP043,Sri Sai Hospitals Hyderabad,Hyderabad,Telangana,Tier1,Y,2021-01-01,C
+HSP044,Ramesh Hospitals Bengaluru,Bengaluru,Karnataka,Tier1,Y,2017-10-09,C
+HSP045,Star Hospitals Guntur,Guntur,Andhra Pradesh,Tier2,Y,2016-04-01,B
+HSP046,Aster Hospitals Bengaluru,Bengaluru,Karnataka,Tier2,Y,2017-07-23,A
+HSP047,Continental Hospitals Chennai,Chennai,Tamil Nadu,Tier3,Y,2021-06-05,B
+HSP048,Medicover Hospitals Guntur,Guntur,Andhra Pradesh,Tier3,Y,2015-08-09,B
+HSP049,Medicover Hospitals Bengaluru,Bengaluru,Karnataka,Tier2,Y,2016-07-05,C
+HSP050,Aster Hospitals Chennai,Chennai,Tamil Nadu,Tier1,Y,2020-08-31,A
+HSP013,Narayana Hospital Guntur,Guntur,Andhra Pradesh,Tier2,Y,2022-12-12,C

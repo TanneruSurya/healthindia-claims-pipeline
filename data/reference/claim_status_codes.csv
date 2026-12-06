@@ -1,0 +1,7 @@
+status_code,status_description,is_final
+REGISTERED,Claim intimated and registered,N
+UNDER_REVIEW,Medical team reviewing,N
+QUERY_RAISED,Documents requested from hospital/member,N
+APPROVED,"Approved, pending payment",N
+REJECTED,Claim rejected,Y
+SETTLED,Payment released,Y
